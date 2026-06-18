@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+code/.venv/
+code/venv/
+
+# Local cache & logs
+logs/
+code/state/
+code/sandbox/
+code/usage.json
+
+# OS files
+.DS_Store
+
+# Pytest caches
+.pytest_cache/
+code/.pytest_cache/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
