@@ -1,3 +1,6 @@
+## Demo Video
+https://youtu.be/tLesMq-YYPA
+
 # Cognitive AI Orchestrator (Session 8 & 9)
 
 This repository contains the codebase for a state-of-the-art **Cognitive AI Orchestrator** developed for Sessions 8 and 9. It features a dynamic, growing-graph orchestrator powered by `NetworkX` that routes complex queries across parallel skills, dynamically validates intermediate outputs via an auto-inserted `critic` check, and executes robust failover policies (including a Playwright-based multi-layered `browser` skill cascade).
