@@ -219,7 +219,7 @@ S9/code/
   pyproject.toml                  MOD  +playwright +pillow +trafilatura +lxml
   prompts/planner.md              MOD  catalogue line + 3 prompt rules
   prompts/browser.md              MOD  STUB → real prompt
-  browser/__init__.py             PORT from S9SharedCode (unchanged)
+  browser/__init__.py             PORT from S9-BrowserAgentAutonomousWeb (unchanged)
   browser/client.py               PORT + +chat() +cost_by_agent() +session
   browser/dom.py                  PORT (unchanged)
   browser/highlight.py            PORT (unchanged)
@@ -233,7 +233,7 @@ llm_gatewayV9/
 ```
 
 The Browser-driver core (`client.py`, `dom.py`, `highlight.py`,
-`driver.py`) is the same code that landed in S9SharedCode/code/browser/.
+`driver.py`) is the same code that landed in S9-BrowserAgentAutonomousWeb/code/browser/.
 The only file added during integration is `browser/skill.py`. The
 `client.py` / `driver.py` additions (chat(), force_path, A11yDriver)
 were made before the integration round, in the Layer-2b work.

@@ -1,11 +1,11 @@
 # S9 Browser SoM driver — feature parity vs browser-use
 
 This doc cross-references our framework-free Layer-3 driver
-(`S9SharedCode/code/browser/*`) against the feature set of
+(`S9-BrowserAgentAutonomousWeb/code/browser/*`) against the feature set of
 `browser-use@main`'s vision mode (audited June 2026). The columns are:
 
 - **Status**: ✓ matched · ⚠ partial / deliberate trade-off · ✗ not implemented
-- **Our impl**: file path and line range in `S9SharedCode/code/browser/`
+- **Our impl**: file path and line range in `S9-BrowserAgentAutonomousWeb/code/browser/`
 - **browser-use ref**: file path inside their repo (audit source of truth)
 
 Total shipped LOC: **~720** across 5 files

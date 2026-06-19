@@ -21,7 +21,7 @@ and re-invokes the Planner.
 
 This file is the ONLY new code in the integration. The four files
 already on disk (client.py, dom.py, highlight.py, driver.py) are
-ported verbatim from S9SharedCode/code/browser/ and untouched.
+ported verbatim from S9-BrowserAgentAutonomousWeb/code/browser/ and untouched.
 """
 from __future__ import annotations
 

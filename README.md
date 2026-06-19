@@ -1,7 +1,7 @@
 ## Demo Video
 https://youtu.be/tLesMq-YYPA
 
-# Cognitive AI Orchestrator (Session 8 & 9)
+# S9-BrowserAgentAutonomousWeb (Cognitive AI Orchestrator)
 
 This repository contains the codebase for a state-of-the-art **Cognitive AI Orchestrator** developed for Sessions 8 and 9. It features a dynamic, growing-graph orchestrator powered by `NetworkX` that routes complex queries across parallel skills, dynamically validates intermediate outputs via an auto-inserted `critic` check, and executes robust failover policies (including a Playwright-based multi-layered `browser` skill cascade).
 
@@ -37,7 +37,7 @@ The `browser` skill is a multi-layered cascade designed to solve web retrieval t
 ## 📂 Repository Structure
 
 ```
-S9SharedCode/
+S9-BrowserAgentAutonomousWeb/
 ├── code/
 │   ├── browser/                   # Playwright browser cascade skill
 │   │   ├── driver.py              # A11y & Interactive Playwright driver
